@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 88
+extend-exclude = ["**/migrations"]
+
+[tool.coverage.run]
+source = ["habits", "notifications", "config"]
+omit = ["*/migrations/*","*/tests.py","*/wsgi.py","*/asgi.py"]
+
+[tool.coverage.report]
+fail_under = 80
